@@ -22,6 +22,8 @@
 	</configuration>
     </plugin>
 
+这些配置项几乎不需要修改就可以直接运行，默认这个插件回去寻找 tcp://localhost:2375 来完成构建的工作，当你的Docker环境在远端服务器上时，你需要在Maven运行环境变量里面设置**DOCKER_HOST=tcp://serverip:serverport** 。例如在Eclipse环境下面：
 
+ 
 
 https://hub.docker.com/_/java/
