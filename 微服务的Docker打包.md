@@ -23,7 +23,11 @@
 	</configuration>
 </plugin>
 ```
-这些配置项几乎不需要修改就可以直接运行，默认这个插件回去寻找 _**tcp://localhost:2375**_ 来完成构建的工作，当你的Docker环境在远端服务器上时，你需要在Maven运行环境变量里面设置_**DOCKER_HOST=tcp://serverip:serverport**_ 。例如在Eclipse环境下面（如图：图暂缺）：
+#DOKCER_HOST的指定。
+POM配置项几乎不需要修改就可以直接运行，默认这个插件会去寻找 _**tcp://localhost:2375**_ 来完成构建的工作，当你的Docker环境在远端服务器上时，你需要在Maven运行环境变量里面设置_**DOCKER_HOST=tcp://serverip:serverport**_ 。例如在Eclipse环境下面（如图：图暂缺）：
 
+#巨大的DOCKER文件的裁剪
 另外，默认Java 8 的 Docker Base Image ***Very Huge！！！***, 随便打包都是 700多M，因此我们建议使用 ***alpine*** 的 Java 环境来构建Docker，例如 8u92-jre-alpine，所有的Java Docker 环境都在下面的链接中，可以根据具体情况来使用。
 https://hub.docker.com/_/java/
+
+#容器的自动运行
