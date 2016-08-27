@@ -2,29 +2,25 @@
 
 #POM.xml 的相关设定
     <plugin>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-maven-plugin</artifactId>
-			</plugin>
-			<plugin>
-				<groupId>com.spotify</groupId>
-				<artifactId>docker-maven-plugin</artifactId>
-				<configuration>
-					<imageName>pipeline-role-service</imageName>
-					<forceTags>true</forceTags>
-					<imageTags>
-						<imageTag>latest</imageTag>
-					</imageTags>
-					<baseImage>java</baseImage>
-					<entryPoint>["java", "-jar", "/${project.build.finalName}.jar"]</entryPoint>
-					<resources>
-						<resource>
-							<targetPath>/</targetPath>
-							<directory>${project.build.directory}</directory>
-							<include>${project.build.finalName}.jar</include>
-						</resource>
-					</resources>
-				</configuration>
-			</plugin>
+    <groupId>com.spotify</groupId>
+    <artifactId>docker-maven-plugin</artifactId>
+	<configuration>
+		<imageName>pipeline-role-service</imageName>
+		<forceTags>true</forceTags>
+		<imageTags>
+			<imageTag>latest</imageTag>
+		</imageTags>
+		<baseImage>java</baseImage>
+		<entryPoint>["java", "-jar", "/${project.build.finalName}.jar"]</entryPoint>
+		<resources>
+			<resource>
+				<targetPath>/</targetPath>
+				<directory>${project.build.directory}</directory>
+				<include>${project.build.finalName}.jar</include>
+			</resource>
+		</resources>
+	</configuration>
+</plugin>
 
 
 
